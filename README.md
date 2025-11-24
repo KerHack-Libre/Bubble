@@ -1,6 +1,6 @@
 <img src="assets/images/logos/bubble-logo.png" width="125"  height="" alt="gll-logo" style="margin-right:20px;border-radius:20px"  align="left"/>
 
-# Bubble
+# Bubble 🫧
 
 ![bubble](https://img.shields.io/badge/Bubble-container-purple?logo=linux&logoColor=white)
 ![version](https://img.shields.io/badge/version-0.1.0-blueviolet)
